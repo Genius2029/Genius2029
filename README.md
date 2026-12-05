@@ -6,18 +6,6 @@
   Python Backend Engineer focused on distributed architectures, data consistency, and systems that survive partial outages.
 </p>
 
-<!-- Замени ссылки на свои или удали ненужное -->
-<p align="center">
-  <a href="https://t.me">
-    <img src="https://shields.io" />
-  </a>
-  <a href="mailto:your@email.com">
-    <img src="https://shields.io" />
-  </a>
-</p>
-
-</div>
-
 ---
 
 ### Engineering Principles
@@ -68,11 +56,4 @@ Happy-path code is easy. Real engineering starts when brokers go down, networks 
 * **Core architecture:** Async REST API, JWT authentication with bcrypt hashing, custom categorization, date-range filtering, and interactive spending visualizations.
 
 ---
-
-### GitHub Metrics
-
-<div align="center">
-  <img height="165em" src="https://vercel.app" />
-  <img height="165em" src="https://vercel.app" />
-</div>
 
