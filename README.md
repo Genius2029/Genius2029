@@ -1,59 +1,53 @@
-<div align="center">
+# Genius2029
 
-<img src="https://demolab.com." alt="Typing SVG" />
+**Python Backend Engineer** focused on async architectures, transactional consistency, and resilient systems under partial failures.
 
-<p align="center">
-  Python Backend Engineer focused on distributed architectures, data consistency, and systems that survive partial outages.
-</p>
-
----
-
-### Engineering Principles
-
-Happy-path code is easy. Real engineering starts when brokers go down, networks drop packets, and concurrent requests fight for the same row.
-
-* **Assume failure by default:** Transactional Outbox, delayed retries, dead-letter queues, and idempotent consumers over blind fire-and-forget.
-* **Enforce consistency at the DB level:** Atomic `UPDATE` statements, deterministic lock ordering to prevent deadlocks, and strict Alembic migrations.
-* **Keep transactions short:** External I/O (payment gateways, Telegram API) never holds a database connection open.
-* **Production mindset:** Containerized services, health checks, structured JSON logs with correlation IDs, and automated CI pipelines.
+[![Order Pipeline](https://img.shields.io/badge/Repo-order--pipeline-181717?style=flat-square&logo=github)](https://github.com/Genius2029/order-pipeline)
+[![Support CRM](https://img.shields.io/badge/Repo-support--crm-181717?style=flat-square&logo=github)](https://github.com/Genius2029/support-crm)
+[![Finance Tracker](https://img.shields.io/badge/Repo-finance--tracker-181717?style=flat-square&logo=github)](https://github.com/Genius2029/finance-tracker)
 
 ---
 
-### Tech Stack
+## Core Engineering Approach
 
-<div align="left">
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-</div>
+* **Failure-first design:** Transactional Outbox, delayed retries, dead-letter queues, and idempotent consumers instead of blind fire-and-forget.
+* **Database-enforced invariants:** Atomic conditional `UPDATE` queries, deterministic lock ordering to avoid deadlocks, and versioned migrations.
+* **Short transactions:** External I/O (payment providers, Telegram API, brokers) is kept outside active database transactions.
+* **Operability:** Containerized services, health endpoints, structured logging with correlation IDs, and CI checks.
 
 ---
 
-### Featured Systems
+## Tech Stack
 
-#### 01. [Order Pipeline](https://github.com) — Event-Driven Order Processing
-> Asynchronous backend built with **FastAPI, RabbitMQ, PostgreSQL, and Redis** that continues accepting orders even when the message broker is down.
-* **Guaranteed delivery:** Transactional Outbox writes orders and events in a single DB transaction; a dedicated relay publishes events asynchronously.
-* **Zero overselling & duplicate safety:** Atomic conditional `UPDATE` with ID-ordered locking prevents race conditions and deadlocks; consumers deduplicate via `message_id`.
-* **Resilience:** TTL-based delay queues with DLQ, background reaper for expired unpaid orders, and fail-open Redis caching + fixed-window rate limiting.
-
-#### 02. [Support CRM](https://github.com) — Real-Time Customer Support Platform
-> Connects an **aiogram 3** Telegram client bot with a **FastAPI + WebSockets** manager panel.
-* **Delivery-first persistence:** Replies are dispatched to Telegram before being committed to PostgreSQL — the UI never displays an undelivered message.
-* **Hardened WebSockets:** Auth token is passed via the first frame (never leaked in URL logs); sockets act strictly as lightweight state-change signals without holding DB connections.
-* **Security:** Untrusted Telegram inputs are sanitized on the frontend to eliminate XSS vectors.
-
-#### 03. [Finance Tracker](https://github.com) — Personal Finance Analytics
-> Full-stack web application powered by **FastAPI, SQLModel, PostgreSQL, and Chart.js**.
-* **Core architecture:** Async REST API, JWT authentication with bcrypt hashing, custom categorization, date-range filtering, and interactive spending visualizations.
+| Layer | Technologies |
+| :--- | :--- |
+| **Backend & API** | Python, FastAPI, SQLAlchemy (Async), SQLModel, Alembic |
+| **Messaging & Cache** | RabbitMQ, Redis |
+| **Database & Infra** | PostgreSQL, Docker, Linux, Git |
+| **Bots & Frontend** | aiogram 3, WebSockets, Chart.js |
 
 ---
 
+## Featured Projects
+
+### 01. Order Pipeline — Event-Driven Order Processing
+Async order engine built with **FastAPI**, **PostgreSQL**, **RabbitMQ**, and **Redis** designed to accept orders even when downstream brokers degrade.
+* **Transactional Outbox:** Persists orders and domain events atomically; a relay worker publishes events asynchronously.
+* **Concurrency & Idempotency:** Conditional atomic updates, ordered row locking against deadlocks, and `message_id` deduplication.
+* **Resilience:** TTL delay queues with DLQ, unpaid-order expiration worker, fail-open Redis caching, and rate limiting.
+
+`order-pipeline` — [View Repository](https://github.com/Genius2029/order-pipeline)
+
+### 02. Support CRM — Real-Time Support Platform
+Bridges an **aiogram 3** Telegram bot with a **FastAPI + WebSockets** operator workspace.
+* **Delivery-first flow:** Outbound replies are sent via Telegram before committing state to PostgreSQL so operators never see phantom deliveries.
+* **WebSocket discipline:** Authentication happens on the first frame (avoiding token leaks in URLs/logs); sockets carry lightweight state updates without holding DB connections.
+* **Input safety:** Untrusted Telegram payloads are sanitized on the frontend to prevent XSS.
+
+`support-crm` — [View Repository](https://github.com/Genius2029/support-crm)
+
+### 03. Finance Tracker — Personal Finance Analytics
+Full-stack finance app built with **FastAPI**, **SQLModel**, **PostgreSQL**, and **Chart.js**.
+* Async REST API with JWT auth (`bcrypt` password hashing), custom categories, date-range filtering, and interactive spending charts.
+
+`finance-tracker` — [View
