@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://media1.tenor.com/m/4_8sO7W5gV8AAAAC/isagi-yoichi-blue-lock.gif" width="460" alt="Banner" />
+  <img src="./nagi.gif" width="460" alt="Nagi Seishiro" />
 
   <h1>Genius2029</h1>
 </div>
