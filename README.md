@@ -1,20 +1,21 @@
 <div align="center">
-  <img src="./nagi.gif" width="374" alt="Nagi Seishiro" />
-
+  <img src="./nagi.gif" width="200" alt="Nagi Seishiro" />
   <h1>Genius2029</h1>
+  <p>Backend Developer | Python</p>
 </div>
 
 ---
 
 ### About Me
 
-Backend developer focused on Python, async APIs, and databases. I like building systems that stay reliable under load, figuring out how things work under the hood, and steadily leveling up my engineering skills.
+Backend developer focused on Python, async APIs, and databases.
+Building reliable systems and exploring backend architecture.
 
 ---
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Genius2029&theme=tokyonight" height="165" alt="GitHub Stats" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Genius2029&theme=tokyonight" height="165" alt="Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Genius2029&theme=tokyonight" height="150" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Genius2029&theme=tokyonight" height="150" />
 </div>
 
 ---
@@ -23,7 +24,7 @@ Backend developer focused on Python, async APIs, and databases. I like building 
 
 <div align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,fastapi,postgres,rabbitmq,redis,js,html,css,docker,linux,git,github&theme=dark" alt="Tech Stack" />
+    <img src="https://skillicons.dev/icons?i=python,fastapi,postgres,rabbitmq,redis,js,html,css,docker,linux,git,github&theme=dark" />
   </a>
 </div>
 
@@ -31,6 +32,6 @@ Backend developer focused on Python, async APIs, and databases. I like building 
 
 ### Featured Projects
 
-* **[Order Pipeline](https://github.com/Genius2029/order-pipeline)** — Event-driven order backend (`FastAPI`, `PostgreSQL`, `RabbitMQ`, `Redis`) with Transactional Outbox, atomic locking, idempotency, and DLQ retries.
-* **[Finance Tracker](https://github.com/Genius2029/finance-tracker)** — Personal finance app (`FastAPI`, `SQLModel`, `PostgreSQL`, `Chart.js`) with JWT auth, categories, filters, and spending charts.
-* **[Support CRM](https://github.com/Genius2029/support-crm)** — Real-time support platform (`aiogram 3`, `FastAPI`, `WebSockets`, `PostgreSQL`) connecting a Telegram bot with a live operator panel.
+- **[Order Pipeline](https://github.com/Genius2029/order-pipeline)** — Event-driven backend with Transactional Outbox, atomic locking, idempotency, and DLQ retries.
+- **[Finance Tracker](https://github.com/Genius2029/finance-tracker)** — Personal finance app with JWT authentication, filtering, and spending charts.
+- **[Support CRM](https://github.com/Genius2029/support-crm)** — Real-time support platform with Telegram integration and live operator panel.
