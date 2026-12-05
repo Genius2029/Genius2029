@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./nagi.gif" width="400" alt="Nagi Seishiro" />
+  <img src="./nagi.gif" width="400" height="320" alt="Nagi Seishiro" />
   <h1>Genius2029</h1>
   <p>Backend Developer | Python</p>
 </div>
