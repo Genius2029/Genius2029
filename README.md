@@ -13,8 +13,8 @@ Backend developer focused on Python, async APIs, and databases. I like building 
 ---
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Genius2029&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&ring_color=7aa2f7&icon_color=7aa2f7&text_color=c0caf5&title_color=bb9af7" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Genius2029&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&langs_count=6&text_color=c0caf5&title_color=bb9af7" height="165" alt="Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Genius2029&theme=tokyonight" height="165" alt="GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Genius2029&theme=tokyonight" height="165" alt="Top Languages" />
 </div>
 
 ---
@@ -32,4 +32,5 @@ Backend developer focused on Python, async APIs, and databases. I like building 
 ### Featured Projects
 
 * **[Order Pipeline](https://github.com/Genius2029/order-pipeline)** — Event-driven order backend (`FastAPI`, `PostgreSQL`, `RabbitMQ`, `Redis`) with Transactional Outbox, atomic locking, idempotency, and DLQ retries.
-* **[Finance Tracker](https://github.com/Genius2029/finance-tracker)** — Personal finance app (`FastAPI`, `SQLModel`, `PostgreSQL`, `Chart
+* **[Finance Tracker](https://github.com/Genius2029/finance-tracker)** — Personal finance app (`FastAPI`, `SQLModel`, `PostgreSQL`, `Chart.js`) with JWT auth, categories, filters, and spending charts.
+* **[Support CRM](https://github.com/Genius2029/support-crm)** — Real-time support platform (`aiogram 3`, `FastAPI`, `WebSockets`, `PostgreSQL`) connecting a Telegram bot with a live operator panel.
