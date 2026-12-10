@@ -1,37 +1,27 @@
-<div align="center">
-  <img src="./nagi.gif" width="400" height="180" alt="Nagi Seishiro" />
-  <h1>Genius2029</h1>
-  <p>Backend Developer | Python</p>
-</div>
+# Python backend developer
 
----
+APIs, Telegram bots and event-driven backends that keep working when something fails.
 
-### About Me
+## What I can build
 
-Backend developer focused on Python, async APIs, and databases.
-Building reliable systems and exploring backend architecture.
+- **Telegram bots** with a web panel for managers (real-time, WebSockets)
+- **Backends for shops and booking systems**: orders, payments, notifications, background jobs
+- **Web dashboards** with charts and clean, responsive design
 
----
+## Featured projects
 
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Genius2029&theme=tokyonight" height="150" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Genius2029&theme=tokyonight" height="150" />
-</div>
+- **[Order Pipeline](https://github.com/Genius2029/order-pipeline)**: event-driven order processing with a transactional outbox, atomic stock reservation, idempotent consumers and retries with dead-letter queues
+- **[Support CRM](https://github.com/Genius2029/support-crm)**: Telegram bot and a real-time manager panel
+- **[Finance Tracker](https://github.com/Genius2029/finance-tracker)**: personal finance app with JWT auth, filters and spending charts
 
----
+## Tech stack
 
-### Tech Stack
+[![](https://skillicons.dev/icons?i=python,fastapi,postgres,rabbitmq,redis,js,html,css,docker,linux,git,github&theme=dark)](https://skillicons.dev)
 
-<div align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,fastapi,postgres,rabbitmq,redis,js,html,css,docker,linux,git,github&theme=dark" />
-  </a>
-</div>
+## Contact
 
----
+Available for small projects. Message me on Kmong: *(link to your profile)*
 
-### Featured Projects
+## 한국어
 
-- **[Order Pipeline](https://github.com/Genius2029/order-pipeline)** — Event-driven backend with Transactional Outbox, atomic locking, idempotency, and DLQ retries.
-- **[Finance Tracker](https://github.com/Genius2029/finance-tracker)** — Personal finance app with JWT authentication, filtering, and spending charts.
-- **[Support CRM](https://github.com/Genius2029/support-crm)** — Real-time support platform with Telegram integration and live operator panel.
+안녕하세요, Python 백엔드 개발자입니다. 텔레그램 봇, API 서버, 웹 대시보드를 제작합니다. 위의 프로젝트에서 실제로 작동하는 결과물을 확인하실 수 있습니다.
