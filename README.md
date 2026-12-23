@@ -21,7 +21,3 @@ APIs, Telegram bots and event-driven backends that keep working when something f
 ## Contact
 
 Available for small projects. Message me on Kmong: *(link to your profile)*
-
-## 한국어
-
-안녕하세요, Python 백엔드 개발자입니다. 텔레그램 봇, API 서버, 웹 대시보드를 제작합니다. 위의 프로젝트에서 실제로 작동하는 결과물을 확인하실 수 있습니다.
