@@ -20,4 +20,4 @@ APIs, Telegram bots and event-driven backends that keep working when something f
 
 ## Contact
 
-Available for small projects. Message me on Kmong: *(link to your profile)*
+Available for small projects. Message me on Fiverr: *(https://www.fiverr.com/genius6432?public_mode=true)*
